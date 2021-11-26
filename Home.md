@@ -829,3 +829,4 @@ Authentication doesn't work well with REST, you just can't really do authenticat
 - [The github repo for the course](https://github.com/FrontendMasters/api-design-node-v3).
 - [Mongoose website](https://mongoosejs.com/).
 - [Mongoose schema types](https://mongoosejs.com/docs/schematypes.html).
+- [Use import in commonjs using babel](https://stackoverflow.com/a/63486356).
