@@ -419,6 +419,12 @@ TL;DR Schemas are the instructions for the models.
 > Design your data with Schemas, convert those Schemas to models, and then you have your controllers use the models to query and perform CRUD (Create, Read, Update, Destroy), finally the resources activate the controllers. There you go, you have a REST API.
 
 > Orders in the Schema definition do not matter at all, but on the indexes like in `itemSchema.index(...)` orders matters.
+>
+> Let's say we have `itemSchema.index({ list: 1, name: 1 })`, that means we search for schema `list` and then search the component `name` inside of the searching result before. and `1` means the sorting order is from the first item. `itemSchema.index(...)` is for compound index.
+>
+> For more info about indexes: https://mongoosejs.com/docs/guide.html#indexes
+>
+> For more info about compound index: https://docs.mongodb.com/manual/core/index-compound/
 
 > MongoDB use BSON, which is like JSON which does have ordering.
 
